@@ -1,0 +1,23 @@
+ESULI — sito del clan Clash of Clans #2GCG08UCJ
+https://esuli-clan.lovable.app
+
+Copyright (c) 2026 Clan ESULI e gli autori del progetto. Tutti i diritti riservati.
+Ideazione e direzione creativa: Scianni (vedi pagina /paternita).
+
+1. Nessuna licenza d'uso è concessa. Senza autorizzazione scritta non è consentito
+   copiare, riprodurre, ripubblicare, modificare, distribuire o usare per altri siti
+   o clan la grafica, i fogli di stile, le animazioni, i testi, l'impaginazione e il
+   codice originali di questo progetto, in tutto o in parte.
+
+2. L'accesso al repository o al progetto Lovable non comporta alcuna cessione di
+   diritti e non autorizza copie, fork o remix.
+
+3. Restano esclusi, e soggetti alle rispettive licenze e ai rispettivi titolari:
+   - Clash of Clans, marchi, stemmi e dati di gioco (Supercell). Questo sito non è
+     ufficiale e non è approvato da Supercell;
+   - librerie open source elencate in package.json e i componenti shadcn/ui in
+     src/components/ui;
+   - i font Cinzel, Cormorant Garamond e Bodoni Moda;
+   - i dati di gioco di ClashKingAssets citati in src/lib/townhall-caps.ts.
+
+4. Sono fatti salvi gli usi consentiti dalla legge.
